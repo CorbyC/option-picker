@@ -51,10 +51,10 @@ The page is designed for phone use first.
 Use a new Firebase project, separate from `shallow-sea-tiles`.
 
 - Display name: **Option Picker**
-- Project ID: `option-picker`
-- Public URL: `https://option-picker.web.app`
+- Project ID: `option-picker-1`
+- Public URL: `https://option-picker-1.web.app`
 
-If `option-picker` is taken when the project is created, use the nearest free ID and record the real URL.
+`option-picker` was taken when the project was created, so the nearest free ID `option-picker-1` is in use.
 
 The site is static HTML, CSS, and JavaScript on Firebase Hosting. No framework and no backend.
 
@@ -84,7 +84,7 @@ Planning notes stay out of the public repo.
 ## Done when
 
 - The public repo exists at `https://github.com/CorbyC/option-picker`.
-- The page is live at `https://option-picker.web.app`, or at the fallback URL if that project ID was taken.
+- The page is live at `https://option-picker-1.web.app`.
 - Option count 12 and pick count 5 produce 5 unique numbers from 1 through 12, sorted low to high.
 - Invalid inputs show a short clear message and do not show a stale **result** as if it were new.
 - A second **pick** is independent of the first.

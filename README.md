@@ -2,7 +2,7 @@
 
 Pick unique random numbers from 1 through a chosen option count.
 
-Live site: not deployed yet. Intended URL: https://option-picker.web.app
+Live site: not deployed yet. Intended URL: https://option-picker-1.web.app
 
 ## Use
 
@@ -22,7 +22,7 @@ The site is plain HTML, CSS, and JavaScript. There is no framework and no backen
 
 ## Hosting
 
-Firebase Hosting project: `option-picker`.
+Firebase Hosting project: `option-picker-1`.
 
 ```bash
 firebase deploy --only hosting
