@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Option Picker</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <meta name="theme-color" content="#1c2430" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="page">
+    <header class="top">
+      <h1>Option Picker</h1>
+      <form class="form" id="pick-form" novalidate>
+        <label class="field" for="option-count">
+          <span>Option count</span>
+          <input
+            id="option-count"
+            name="option-count"
+            type="text"
+            inputmode="numeric"
+            autocomplete="off"
+            enterkeyhint="next"
+          />
+        </label>
+        <label class="field" for="pick-count">
+          <span>Pick count</span>
+          <input
+            id="pick-count"
+            name="pick-count"
+            type="text"
+            inputmode="numeric"
+            autocomplete="off"
+            enterkeyhint="go"
+          />
+        </label>
+        <button class="pick" type="submit">Pick</button>
+      </form>
+    </header>
+
+    <p class="message" id="message" role="status" aria-live="polite" hidden></p>
+    <section class="result" id="result" aria-live="polite"></section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

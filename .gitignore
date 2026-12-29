@@ -1,0 +1,9 @@
+.scratch/
+.agents/
+skills-lock.json
+.firebase/
+firebase-debug.log
+firebase-debug.*.log
+node_modules/
+.DS_Store
+Thumbs.db
