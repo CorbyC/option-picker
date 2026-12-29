@@ -2,7 +2,7 @@
 
 Pick unique random numbers from 1 through a chosen option count.
 
-Live site: not deployed yet. Intended URL: https://option-picker-1.web.app
+Live site: https://option-picker-1.web.app
 
 ## Use
 
